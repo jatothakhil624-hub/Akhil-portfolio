@@ -140,10 +140,10 @@ export default function ContactSection() {
                 </div>
 
                 <div className="mt-5 space-y-3.5">
-                  <div className="flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-black/25 p-3.5">
+                  <div className="flex items-center justify-between gap-2 rounded-xl border border-white/10 bg-black/25 p-3 sm:gap-3 sm:p-3.5">
                     <a
                       href={`mailto:${profile.email}`}
-                      className="flex min-w-0 items-center gap-3"
+                      className="flex min-w-0 items-center gap-2.5 sm:gap-3"
                     >
                       <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-pink-400/25 bg-pink-500/10 text-[#FFD400]">
                         <Mail className="h-4 w-4" />
@@ -152,7 +152,7 @@ export default function ContactSection() {
                         <p className="font-mono text-[10px] uppercase tracking-wider text-pink-200/60">
                           Email
                         </p>
-                        <p className="truncate text-sm font-semibold text-white transition hover:text-[#FFD400]">
+                        <p className="truncate text-xs font-semibold text-white transition hover:text-[#FFD400] sm:text-sm">
                           {profile.email}
                         </p>
                       </div>
@@ -160,7 +160,7 @@ export default function ContactSection() {
                     <button
                       type="button"
                       onClick={handleCopyEmail}
-                      className="inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-lg border border-pink-400/35 bg-pink-500/15 px-3 py-1.5 text-xs font-semibold text-white transition hover:border-[#FFD400] hover:text-[#FFD400]"
+                      className="inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-lg border border-pink-400/35 bg-pink-500/15 px-2.5 py-1.5 text-[11px] font-semibold text-white transition hover:border-[#FFD400] hover:text-[#FFD400] sm:px-3 sm:text-xs"
                     >
                       {copied ? (
                         <>

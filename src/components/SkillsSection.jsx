@@ -28,14 +28,14 @@ export default function SkillsSection() {
                 {category.group}
               </h3>
 
-              <div className="grid grid-cols-2 gap-3.5 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
+              <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3.5 md:grid-cols-4 lg:grid-cols-5">
                 {category.items.map((skill) => (
                   <div
                     key={skill.name}
-                    className="studio-card flex items-center gap-3.5 rounded-xl px-4 py-3.5"
+                    className="studio-card flex items-center gap-2.5 rounded-xl px-3 py-3 sm:gap-3.5 sm:px-4 sm:py-3.5"
                   >
                     <TechIcon id={skill.id} />
-                    <span className="truncate text-sm font-semibold text-white/95">
+                    <span className="truncate text-xs font-semibold text-white/95 sm:text-sm">
                       {skill.name}
                     </span>
                   </div>

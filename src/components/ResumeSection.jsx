@@ -57,7 +57,7 @@ export default function ResumeSection({ onDownloadResume }) {
 
                   {/* Left Slot */}
                   <div
-                    className={`pl-14 md:pl-0 ${
+                    className={`pl-12 sm:pl-14 md:pl-0 ${
                       isLeft ? "md:pr-6" : "hidden md:block"
                     }`}
                   >
@@ -66,7 +66,7 @@ export default function ResumeSection({ onDownloadResume }) {
 
                   {/* Right Slot */}
                   <div
-                    className={`pl-14 md:pl-0 ${
+                    className={`pl-12 sm:pl-14 md:pl-0 ${
                       isLeft ? "hidden md:block" : "md:pl-6"
                     }`}
                   >
