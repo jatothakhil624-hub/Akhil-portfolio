@@ -1,7 +1,6 @@
 import { useMemo, useState } from "react";
-import { ArrowUpRight, CheckCircle2, Github, Layers, X } from "lucide-react";
+import { ArrowUpRight, CheckCircle2, FolderGit2, Github, Layers, X } from "lucide-react";
 import { PORTFOLIO_DATA } from "../data/portfolioData";
-import SectionHeader from "./SectionHeader";
 
 function ProjectThumbnail({ type, urlLabel }) {
   return (
@@ -107,15 +106,25 @@ export default function WorkSection() {
   return (
     <section id="work" className="relative border-t border-pink-500/15 py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-14">
-        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-          <SectionHeader
-            eyebrow="02 // SELECTED WORK"
-            title="Projects & Web Applications"
-            subtitle="Full-stack web applications engineered for clean UI, reliable REST APIs, and scalable data models."
-          />
+        {/* Centered Header matching About Me, Skills, Education & Contact */}
+        <div className="text-center">
+          <div className="inline-flex items-center justify-center gap-2.5">
+            <FolderGit2 className="h-6 w-6 text-[#FFD400]" />
+            <h2 className="font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+              Projects &amp; Web Applications
+            </h2>
+          </div>
+          <div className="mx-auto mt-3 h-[3px] w-28 rounded-full bg-gradient-to-r from-[#d90b91] to-[#FFD400]" />
+          <p className="mx-auto mt-4 max-w-2xl text-sm text-pink-100/75">
+            Full-stack web applications engineered for clean UI, reliable REST APIs, and scalable data models.
+          </p>
 
-          {/* Single-row Category Filter Pills */}
-          <div className="flex shrink-0 flex-wrap gap-2" role="tablist" aria-label="Project categories">
+          {/* Centered Category Filter Pills */}
+          <div
+            className="mt-7 flex flex-wrap justify-center gap-2"
+            role="tablist"
+            aria-label="Project categories"
+          >
             {categories.map((cat) => {
               const selected = activeCategory === cat;
               return (
